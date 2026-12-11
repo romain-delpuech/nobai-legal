@@ -1,8 +1,8 @@
 # Politique de confidentialité de NoBai
 
-*Version du 26 novembre 2026*
+*Version du 11 décembre 2026*
 
-NoBai est un jeu de pronostics de football **gratuit** entre amis. Il n'y a ni pari, ni argent en jeu, ni achat dans l'application.
+NoBai est un jeu de pronostics de football **gratuit** entre amis. Il n'y a ni pari, ni argent en jeu, ni achat dans l'application. L'application affiche des **publicités vidéo facultatives** : tu choisis de regarder une pub pour obtenir un bonus (un tour de roue, des parties ou des matchs en plus).
 
 ## 1. Qui est responsable de tes données
 
@@ -17,11 +17,15 @@ Contact : nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
 | Pseudo, pays choisi, photo de profil (facultative) | Toi | T'afficher dans les classements, les ligues et auprès de tes amis ; te classer dans ton pays |
 | Pronostics, points, classements | Ton jeu | Calculer tes points et les classements |
 | Parties du mini-jeu (graine, appuis, score) | Ton jeu | Vérifier les scores et lutter contre la triche avant la remise des lots |
-| Pièces, cartes, éclats, équipe, matchs classés, quêtes, badges, série de connexions, roue | Ton jeu | Faire fonctionner les bonus du jeu |
+| Pièces (avec l'historique des pièces gagnées et dépensées), cartes, éclats, équipe, matchs classés, quêtes, badges, série de connexions, roue | Ton jeu | Faire fonctionner les bonus du jeu et repérer la triche |
+| Code de parrainage, et le lien entre ton compte et celui de l'ami qui t'a invité ou que tu as invité | Toi | Donner les récompenses du parrainage |
+| Quêtes partenaires : la date à laquelle tu as ouvert la page d'un partenaire et récupéré la récompense | Ton jeu | Donner la récompense une seule fois ; compter combien de joueurs ont ouvert la page (chiffre global, sans nom) |
+| Signalements et joueurs bloqués | Toi | Modérer le jeu et ne plus te montrer un joueur bloqué |
+| Identifiant publicitaire de l'appareil, adresse IP, informations sur l'appareil | Google AdMob, quand une pub est chargée | Afficher les pubs, les mesurer et lutter contre la fraude (voir partie 5) |
 | Amis et ligues | Toi | Les fonctions entre amis |
 | Journaux techniques de connexion (adresse IP, type d'appareil, dates) | Notre hébergeur, automatiquement | Sécurité et bon fonctionnement du service |
 
-Nous ne collectons **ni** ta position, **ni** tes contacts, **ni** de données de paiement.
+Nous ne collectons **ni** ta position, **ni** tes contacts, **ni** de données de paiement. Aucune donnée n'est envoyée aux partenaires des quêtes partenaires.
 
 ## 3. Ce que voient les autres joueurs
 
@@ -35,11 +39,11 @@ L'exécution du service que tu demandes en créant un compte (faire fonctionner 
 
 Nous ne vendons pas tes données. Elles sont hébergées par notre prestataire **Supabase**, sur des serveurs situés **en Irlande (Union européenne)**. La connexion passe par **Google**, **Apple** ou **Facebook**, selon ton choix, qui appliquent leur propre politique.
 
-Si de la publicité est ajoutée à l'application, cette politique sera mise à jour avant. Ton accord te sera demandé lorsque la loi l'exige.
+**Publicité : Google AdMob.** Les pubs sont fournies par Google AdMob. Quand une pub est chargée, Google reçoit l'identifiant publicitaire de ton appareil, ton adresse IP et des informations techniques sur l'appareil, selon sa propre politique (policies.google.com/privacy). Dans l'Union européenne, au Royaume-Uni et en Suisse, ton accord est demandé avant toute pub personnalisée ; sans accord, les pubs ne sont pas personnalisées. Tu peux changer ton choix à tout moment dans l'application (Profil, puis Réglages, puis « Mes choix de pub »). Tu peux aussi réinitialiser ou supprimer l'identifiant publicitaire dans les réglages de ton téléphone.
 
 ## 6. Durée de conservation
 
-Tant que ton compte existe. Si tu supprimes ton compte, toutes tes données de jeu sont effacées immédiatement et définitivement. Les journaux techniques de l'hébergeur sont effacés automatiquement après une durée limitée.
+Tant que ton compte existe. Si tu supprimes ton compte, toutes tes données de jeu (y compris l'historique de tes pièces, ton parrainage et tes quêtes) sont effacées immédiatement et définitivement. Les journaux techniques de l'hébergeur sont effacés automatiquement après une durée limitée.
 
 ## 7. Tes droits
 
@@ -60,9 +64,9 @@ Nous t'informerons dans l'application de tout changement important de cette poli
 
 # Política de privacidade do NoBai
 
-*Versão de 26 de novembro de 2026*
+*Versão de 11 de dezembro de 2026*
 
-O NoBai é um jogo de prognósticos de futebol **gratuito** entre amigos. Não há apostas, nem dinheiro em jogo, nem compras na aplicação.
+O NoBai é um jogo de palpites de futebol **gratuito** entre amigos. Não há apostas, nem dinheiro em jogo, nem compras na aplicação. A aplicação mostra **anúncios em vídeo opcionais**: escolhes ver um anúncio para obter um bónus (uma volta da roleta, partidas ou jogos a mais).
 
 ## 1. Quem é responsável pelos teus dados
 
@@ -75,17 +79,21 @@ Contacto: nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
 |---|---|---|
 | Identificador de conta, e-mail, nome e foto do teu perfil Google, Apple ou Facebook | O teu início de sessão com Google, Apple ou Facebook | Iniciar sessão e encontrar a tua conta |
 | Nome de utilizador, país escolhido, foto de perfil (opcional) | Tu | Mostrar-te nos rankings, nas ligas e aos teus amigos; classificar-te no teu país |
-| Prognósticos, pontos, rankings | O teu jogo | Calcular os teus pontos e os rankings |
+| Palpites, pontos, rankings | O teu jogo | Calcular os teus pontos e os rankings |
 | Partidas do mini-jogo (semente, toques, pontuação) | O teu jogo | Verificar as pontuações e combater a batota antes da entrega dos prémios |
-| Moedas, cartas, fragmentos, equipa, jogos classificados, missões, emblemas, sequência de dias, roleta | O teu jogo | Fazer funcionar os bónus do jogo |
+| Moedas (com o histórico das moedas ganhas e gastas), cartas, fragmentos, equipa, jogos classificados, missões, emblemas, sequência de dias, roleta | O teu jogo | Fazer funcionar os bónus do jogo e detetar batota |
+| Código de convite, e a ligação entre a tua conta e a do amigo que te convidou ou que convidaste | Tu | Dar as recompensas dos convites |
+| Missões parceiras: a data em que abriste a página de um parceiro e recebeste a recompensa | O teu jogo | Dar a recompensa uma só vez; contar quantos jogadores abriram a página (número global, sem nomes) |
+| Denúncias e jogadores bloqueados | Tu | Moderar o jogo e deixar de te mostrar um jogador bloqueado |
+| Identificador de publicidade do aparelho, endereço IP, informações do aparelho | Google AdMob, quando um anúncio é carregado | Mostrar os anúncios, medi-los e combater a fraude (ver parte 5) |
 | Amigos e ligas | Tu | As funções entre amigos |
 | Registos técnicos de ligação (endereço IP, tipo de aparelho, datas) | O nosso alojamento, automaticamente | Segurança e bom funcionamento do serviço |
 
-**Não** recolhemos a tua localização, os teus contactos nem dados de pagamento.
+**Não** recolhemos a tua localização, os teus contactos nem dados de pagamento. Nenhum dado é enviado aos parceiros das missões parceiras.
 
 ## 3. O que os outros jogadores veem
 
-O teu nome de utilizador, a tua foto, os teus pontos, as tuas classificações, os emblemas e cartas em destaque, e os teus prognósticos **depois de os jogos terminarem**. O teu e-mail nunca é mostrado.
+O teu nome de utilizador, a tua foto, os teus pontos, as tuas classificações, os emblemas e cartas em destaque, e os teus palpites **depois de os jogos terminarem**. O teu e-mail nunca é mostrado.
 
 ## 4. Base legal
 
@@ -95,11 +103,11 @@ A execução do serviço que pedes ao criar uma conta (fazer funcionar o jogo e 
 
 Não vendemos os teus dados. São alojados pelo nosso prestador **Supabase**, em servidores situados **na Irlanda (União Europeia)**. O início de sessão passa pela **Google**, pela **Apple** ou pelo **Facebook**, à tua escolha, que aplicam a sua própria política.
 
-Se for adicionada publicidade à aplicação, esta política será atualizada antes. O teu consentimento será pedido quando a lei o exigir.
+**Publicidade: Google AdMob.** Os anúncios são fornecidos pela Google AdMob. Quando um anúncio é carregado, a Google recebe o identificador de publicidade do teu aparelho, o teu endereço IP e informações técnicas do aparelho, segundo a sua própria política (policies.google.com/privacy). Na União Europeia, no Reino Unido e na Suíça, o teu consentimento é pedido antes de qualquer anúncio personalizado; sem consentimento, os anúncios não são personalizados. Podes mudar a tua escolha a qualquer momento na aplicação (Perfil, depois Definições, depois «As minhas escolhas de anúncios»). Também podes repor ou apagar o identificador de publicidade nas definições do teu telemóvel.
 
 ## 6. Conservação
 
-Enquanto a tua conta existir. Se eliminares a tua conta, todos os teus dados de jogo são apagados imediata e definitivamente. Os registos técnicos do alojamento são apagados automaticamente após um prazo limitado.
+Enquanto a tua conta existir. Se eliminares a tua conta, todos os teus dados de jogo (incluindo o histórico das tuas moedas, os convites e as missões) são apagados imediata e definitivamente. Os registos técnicos do alojamento são apagados automaticamente após um prazo limitado.
 
 ## 7. Os teus direitos
 

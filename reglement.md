@@ -1,6 +1,6 @@
-# Règlement des concours — NoBai
+# Règlement des concours : NoBai
 
-*Version du 11 novembre 2026*
+*Version du 11 décembre 2026*
 
 ## 1. Organisateur et partenaires
 
@@ -8,12 +8,12 @@ Les concours sont organisés par l’éditeur de NoBai, Romain Delpuech, avec un
 
 Le partenaire et les lots peuvent **changer chaque semaine**. Ceux de la semaine sont annoncés **dans l’application au plus tard le lundi** (visuel du concours dans le classement ou le mini-jeu, annonce sur l’écran des pronostics) ; ce sont ceux-là qui valent pour la semaine. Cette annonce fait partie du présent règlement. Une semaine sans lot annoncé ne donne que les pièces (article 3).
 
-Contact : WhatsApp +245 955 520 235.
+Contact : nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
 
 ## 2. Participation
 
 - La participation est **gratuite**, sans obligation d'achat, de pari ni de mise d'argent.
-- Elle est ouverte à toute personne qui a un compte NoBai, **sans âge minimum**.
+- Elle est ouverte à toute personne qui a un compte NoBai, **âgée de 13 ans ou plus**.
 - Chaque joueur a **un seul compte**. Les comptes multiples peuvent être exclus des concours.
 - Chaque joueur est classé dans **le pays choisi dans son profil**. Le classement général compte le pays du premier choix ; les concours de la semaine comptent le pays au moment du pronostic ou de la partie.
 
@@ -22,10 +22,10 @@ Contact : WhatsApp +245 955 520 235.
 | Concours | Qui gagne | Lots |
 |---|---|---|
 | **Classement général** (pronostics) | Les **10 premiers** de chaque pays à la fin du **dernier match du dernier championnat** suivi par l’application | Annoncés dans l’application |
-| **Semaine — pronostics** | Les **3 premiers** de chaque pays, du lundi 00:00 au dimanche 23:59 (heure UTC) | Annoncés dans l’application |
-| **Semaine — mini-jeu** | Les **3 premiers** de chaque pays (meilleur score de la semaine), sur la même période | Annoncés dans l’application |
+| **Semaine : pronostics** | Les **3 premiers** de chaque pays, du lundi 00:00 au dimanche 23:59 (heure UTC) | Annoncés dans l’application |
+| **Semaine : mini-jeu** | Les **3 premiers** de chaque pays (meilleur score de la semaine), sur la même période | Annoncés dans l’application |
 
-En plus des lots, des **pièces** (monnaie du jeu, sans valeur en argent) sont versées chaque lundi à tous les joueurs actifs de la semaine, selon leur rang : top 10 % → 50, de 10 à 25 % → 25, de 25 à 50 % → 10, au-delà → 5. Il faut au moins 3 pronostics réglés, ou 1 partie de mini-jeu, dans la semaine.
+En plus des lots, des **pièces** (monnaie du jeu, sans valeur en argent) sont versées chaque lundi aux joueurs actifs de la semaine, selon leur rang dans leur pays : top 10 % → 100, de 10 à 25 % → 50, de 25 à 50 % → 25, au-delà → 10. Pour les pièces des pronostics, il faut au moins 3 pronostics réglés sur des matchs de la semaine ; pour celles du mini-jeu, au moins 1 partie dans la semaine. Un pays doit compter au moins 5 joueurs actifs dans la semaine pour que ses joueurs reçoivent ces pièces. Un joueur sans pays est classé au niveau mondial.
 
 ## 4. Points et départage
 
@@ -60,38 +60,38 @@ Elles sont traitées selon la politique de confidentialité de NoBai. Le pseudo 
 
 ---
 
-# Regulamento dos concursos — NoBai
+# Regulamento dos concursos: NoBai
 
-*Versão de 11 de novembro de 2026*
+*Versão de 11 de dezembro de 2026*
 
 ## 1. Organizador e parceiros
 
 Os concursos são organizados pelo editor do NoBai, Romain Delpuech, com uma empresa parceira para cada concurso. O parceiro atual é a **Bissau Games**.
 
-O parceiro e os prémios podem **mudar todas as semanas**. Os da semana são anunciados **na aplicação, o mais tardar à segunda-feira** (visual do concurso no ranking ou no mini-jogo, anúncio no ecrã dos prognósticos); são esses que valem para a semana. Este anúncio faz parte do presente regulamento. Uma semana sem prémio anunciado só dá moedas (artigo 3).
+O parceiro e os prémios podem **mudar todas as semanas**. Os da semana são anunciados **na aplicação, o mais tardar à segunda-feira** (visual do concurso no ranking ou no mini-jogo, anúncio no ecrã dos palpites); são esses que valem para a semana. Este anúncio faz parte do presente regulamento. Uma semana sem prémio anunciado só dá moedas (artigo 3).
 
-Contacto: WhatsApp +245 955 520 235.
+Contacto: nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
 
 ## 2. Participação
 
 - A participação é **gratuita**, sem obrigação de compra, de aposta nem de dinheiro em jogo.
-- Está aberta a qualquer pessoa com uma conta NoBai, **sem idade mínima**.
+- Está aberta a qualquer pessoa com uma conta NoBai, **com 13 anos ou mais**.
 - Cada jogador tem **uma só conta**. As contas múltiplas podem ser excluídas dos concursos.
-- Cada jogador é classificado no **país escolhido no seu perfil**. O ranking geral conta o país da primeira escolha; os concursos da semana contam o país no momento do prognóstico ou da partida.
+- Cada jogador é classificado no **país escolhido no seu perfil**. O ranking geral conta o país da primeira escolha; os concursos da semana contam o país no momento do palpite ou da partida.
 
 ## 3. Os concursos
 
 | Concurso | Quem ganha | Prémios |
 |---|---|---|
-| **Ranking geral** (prognósticos) | Os **10 primeiros** de cada país no fim do **último jogo do último campeonato** seguido pela aplicação | Anunciados na aplicação |
-| **Semana — prognósticos** | Os **3 primeiros** de cada país, de segunda-feira 00:00 a domingo 23:59 (hora UTC) | Anunciados na aplicação |
-| **Semana — mini-jogo** | Os **3 primeiros** de cada país (melhor pontuação da semana), no mesmo período | Anunciados na aplicação |
+| **Ranking geral** (palpites) | Os **10 primeiros** de cada país no fim do **último jogo do último campeonato** seguido pela aplicação | Anunciados na aplicação |
+| **Semana: palpites** | Os **3 primeiros** de cada país, de segunda-feira 00:00 a domingo 23:59 (hora UTC) | Anunciados na aplicação |
+| **Semana: mini-jogo** | Os **3 primeiros** de cada país (melhor pontuação da semana), no mesmo período | Anunciados na aplicação |
 
-Além dos prémios, são pagas **moedas** (moeda do jogo, sem valor em dinheiro) todas as segundas-feiras a todos os jogadores ativos da semana, segundo o seu lugar: top 10 % → 50, de 10 a 25 % → 25, de 25 a 50 % → 10, além disso → 5. É preciso pelo menos 3 prognósticos resolvidos, ou 1 partida do mini-jogo, na semana.
+Além dos prémios, são pagas **moedas** (moeda do jogo, sem valor em dinheiro) todas as segundas-feiras aos jogadores ativos da semana, segundo o seu lugar no seu país: top 10 % → 100, de 10 a 25 % → 50, de 25 a 50 % → 25, além disso → 10. Para as moedas dos palpites, é preciso pelo menos 3 palpites resolvidos em jogos da semana; para as do mini-jogo, pelo menos 1 partida na semana. Um país precisa de pelo menos 5 jogadores ativos na semana para que os seus jogadores recebam estas moedas. Um jogador sem país é classificado a nível mundial.
 
 ## 4. Pontos e desempate
 
-- Os pontos dos prognósticos são calculados pelo servidor, segundo as regras mostradas na aplicação (Definições, depois Regras do jogo).
+- Os pontos dos palpites são calculados pelo servidor, segundo as regras mostradas na aplicação (Definições, depois Regras do jogo).
 - **Em caso de empate**, o ranking desempata por esta ordem:
   1. mais resultados exatos;
   2. depois mais resultados certos;
