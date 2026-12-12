@@ -6,4 +6,4 @@ Jeu de pronostics de football gratuit entre amis · Jogo de prognósticos de fut
 - [Règlement des concours · Regulamento dos concursos](reglement.html)
 - [Supprimer mon compte · Eliminar a minha conta](suppression-compte.html)
 
-Contact : nobai.app.contact@gmail.com · WhatsApp +245 955 520 235
+Contact : nobai.app.contact@gmail.com · WhatsApp +245 956 420 075

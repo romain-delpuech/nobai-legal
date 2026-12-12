@@ -8,7 +8,7 @@ Les concours sont organisés par l’éditeur de NoBai, Romain Delpuech, avec un
 
 Le partenaire et les lots peuvent **changer chaque semaine**. Ceux de la semaine sont annoncés **dans l’application au plus tard le lundi** (visuel du concours dans le classement ou le mini-jeu, annonce sur l’écran des pronostics) ; ce sont ceux-là qui valent pour la semaine. Cette annonce fait partie du présent règlement. Une semaine sans lot annoncé ne donne que les pièces (article 3).
 
-Contact : nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
+Contact : nobai.app.contact@gmail.com ou WhatsApp +245 956 420 075.
 
 ## 2. Participation
 
@@ -56,7 +56,7 @@ Elles sont traitées selon la politique de confidentialité de NoBai. Le pseudo 
 ## 8. Modification et réclamation
 
 - L'organisateur peut modifier ou arrêter un concours en cas de problème technique ou de fraude. Il prévient les joueurs dans l'application.
-- Les réclamations se font par WhatsApp (+245 955 520 235), au plus tard 7 jours après la fin du concours concerné.
+- Les réclamations se font par WhatsApp (+245 956 420 075), au plus tard 7 jours après la fin du concours concerné.
 
 ---
 
@@ -70,7 +70,7 @@ Os concursos são organizados pelo editor do NoBai, Romain Delpuech, com uma emp
 
 O parceiro e os prémios podem **mudar todas as semanas**. Os da semana são anunciados **na aplicação, o mais tardar à segunda-feira** (visual do concurso no ranking ou no mini-jogo, anúncio no ecrã dos palpites); são esses que valem para a semana. Este anúncio faz parte do presente regulamento. Uma semana sem prémio anunciado só dá moedas (artigo 3).
 
-Contacto: nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
+Contacto: nobai.app.contact@gmail.com ou WhatsApp +245 956 420 075.
 
 ## 2. Participação
 
@@ -118,4 +118,4 @@ São tratados segundo a política de privacidade do NoBai. O nome de utilizador 
 ## 8. Alteração e reclamação
 
 - O organizador pode alterar ou parar um concurso em caso de problema técnico ou de fraude. Avisa os jogadores na aplicação.
-- As reclamações fazem-se por WhatsApp (+245 955 520 235), o mais tardar 7 dias após o fim do concurso em causa.
+- As reclamações fazem-se por WhatsApp (+245 956 420 075), o mais tardar 7 dias após o fim do concurso em causa.

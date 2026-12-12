@@ -7,7 +7,7 @@ NoBai est un jeu de pronostics de football **gratuit** entre amis. Il n'y a ni p
 ## 1. Qui est responsable de tes données
 
 Romain Delpuech, éditeur de NoBai (« nous »).
-Contact : nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
+Contact : nobai.app.contact@gmail.com ou WhatsApp +245 956 420 075.
 
 ## 2. Les données que nous traitons
 
@@ -50,7 +50,7 @@ Tant que ton compte existe. Si tu supprimes ton compte, toutes tes données de j
 Tu peux à tout moment :
 - **consulter et corriger** ton pseudo, ton pays et ta photo dans l'application (Profil, puis Réglages) ;
 - **supprimer ton compte** dans l'application (Profil, puis Réglages, puis « Supprimer mon compte »). L'effacement est immédiat et définitif ;
-- **nous écrire** pour supprimer ton compte sans l'application, ou pour toute autre demande (copie de tes données, question) : nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235. Voir aussi la page [Supprimer mon compte](suppression-compte.html).
+- **nous écrire** pour supprimer ton compte sans l'application, ou pour toute autre demande (copie de tes données, question) : nobai.app.contact@gmail.com ou WhatsApp +245 956 420 075. Voir aussi la page [Supprimer mon compte](suppression-compte.html).
 
 ## 8. Âge
 
@@ -71,7 +71,7 @@ O NoBai é um jogo de palpites de futebol **gratuito** entre amigos. Não há ap
 ## 1. Quem é responsável pelos teus dados
 
 Romain Delpuech, editor do NoBai («nós»).
-Contacto: nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235.
+Contacto: nobai.app.contact@gmail.com ou WhatsApp +245 956 420 075.
 
 ## 2. Os dados que tratamos
 
@@ -114,7 +114,7 @@ Enquanto a tua conta existir. Se eliminares a tua conta, todos os teus dados de 
 Podes a qualquer momento:
 - **consultar e corrigir** o teu nome de utilizador, o teu país e a tua foto na aplicação (Perfil, depois Definições);
 - **eliminar a tua conta** na aplicação (Perfil, depois Definições, depois «Eliminar a minha conta»). A eliminação é imediata e definitiva;
-- **escrever-nos** para eliminar a tua conta sem a aplicação, ou para qualquer outro pedido (cópia dos teus dados, pergunta): nobai.app.contact@gmail.com ou WhatsApp +245 955 520 235. Ver também a página [Eliminar a minha conta](suppression-compte.html).
+- **escrever-nos** para eliminar a tua conta sem a aplicação, ou para qualquer outro pedido (cópia dos teus dados, pergunta): nobai.app.contact@gmail.com ou WhatsApp +245 956 420 075. Ver também a página [Eliminar a minha conta](suppression-compte.html).
 
 ## 8. Idade
 
